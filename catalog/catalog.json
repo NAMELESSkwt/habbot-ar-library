@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:17:40.436Z",
+  "updatedAt": "2026-12-04T22:22:51.080Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "after-us",
+      "title": "After Us",
+      "titleAr": "بعدنا",
+      "steamAppId": "1406810",
+      "folderNames": [
+        "After Us"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-04",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/after-us-v1.0.0.haboot",
+      "packSha256": "d40475b7dd3d162de15b5107c7993c49e49d2ec8390f36cb18a4d5cd0c2f6787",
+      "packSizeBytes": 13569,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1406810/library_600x900_2x.jpg?t=1790844190",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1406810/library_hero.jpg?t=1790844190",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1406810/header.jpg?t=1790844190",
+      "description": "تعريب كامل للعبة After Us: القوائم والحوارات والنصوص داخل اللعب (423 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (423 سطر مترجم).",
+      "linesCount": 423
+    },
     {
       "id": "control-resonant",
       "title": "CONTROL Resonant",
