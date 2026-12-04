@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:00:40.601Z",
+  "updatedAt": "2026-12-04T14:44:14.772Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "outlast",
+      "title": "Outlast",
+      "titleAr": "أوت لاست",
+      "steamAppId": "238320",
+      "folderNames": [
+        "Outlast"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-04",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/outlast-v1.0.0.haboot",
+      "packSha256": "a12c47ebbf1d9a0b8a3acb26ef995906ea837c2f283cfb0d1bd2b21ff3e5626e",
+      "packSizeBytes": 86269,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238320/library_600x900_2x.jpg?t=1666817106",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238320/library_hero.jpg?t=1666817106",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106",
+      "description": "تعريب كامل للعبة Outlast: القوائم والحوارات والنصوص داخل اللعب (2,140 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (2,140 سطر مترجم).",
+      "linesCount": 2140
+    },
     {
       "id": "control-resonant",
       "title": "CONTROL Resonant",
