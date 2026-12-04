@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:42:43.702Z",
+  "updatedAt": "2026-12-04T15:42:49.503Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -157,14 +157,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine 5 (IoStore)",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "releaseDate": "2026-12-04",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/phantom-blade-zero-v1.0.1.haboot",
-      "packSha256": "f5b51fd83a9c76169a3ff6fe07c02e0d5107a8df27d7fcebd9b6e565fb45974c",
-      "packSizeBytes": 466461,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.2/phantom-blade-zero-v1.0.2.haboot",
+      "packSha256": "b6d925fcb07b4fe27464ccb3aa07b21702a6bf17e7306156bd261f0d7b13058b",
+      "packSizeBytes": 466459,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -179,7 +179,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/1cd52ca84a3d974c4206e9cb90231956324c5999/library_hero_2x.jpg?t=1793261976",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
       "description": "تعريب كامل بنسبة 100% لجميع القوائم والحوارات والمهارات مع دعم UE5 IoStore والخطوط العربية تلقائياً.",
-      "changelog": "الإصدار 1.0.0 — تعريب كامل لـ 10,599 سطر مع تضمين الخطوط العربية في حزمة UE5.",
+      "changelog": "الإصدار 1.0.2 — تحديث الترجمة (10,599 سطر مترجم).",
       "linesCount": 10599
     },
     {
