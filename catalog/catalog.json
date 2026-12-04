@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:42:38.468Z",
+  "updatedAt": "2026-12-04T15:42:43.702Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -49,14 +49,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-04",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/outlast-v1.0.0.haboot",
-      "packSha256": "a12c47ebbf1d9a0b8a3acb26ef995906ea837c2f283cfb0d1bd2b21ff3e5626e",
-      "packSizeBytes": 86269,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/outlast-v1.0.1.haboot",
+      "packSha256": "4f5baa8bee708396917c5461e3a78bdfb7d41033d31e1f9bb9b91b1b59151647",
+      "packSizeBytes": 86255,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -71,7 +71,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238320/library_hero.jpg?t=1666817106",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106",
       "description": "تعريب كامل للعبة Outlast: القوائم والحوارات والنصوص داخل اللعب (2,140 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (2,140 سطر مترجم).",
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (2,140 سطر مترجم).",
       "linesCount": 2140
     },
     {
