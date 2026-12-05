@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:57:23.595Z",
+  "updatedAt": "2026-12-05T02:57:28.566Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -154,14 +154,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "releaseDate": "2026-12-04",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/after-us-v1.0.1.haboot",
-      "packSha256": "848124e23f9629faed6f623a2e77b295628bf0eb21ca4410f04d67475d34522f",
-      "packSizeBytes": 13569,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.2/after-us-v1.0.2.haboot",
+      "packSha256": "d6e31d568eec3362d3f77d84cff2cd5109e0476a70788a187642299d725c805f",
+      "packSizeBytes": 13434,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -176,7 +176,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1406810/library_hero.jpg?t=1790844190",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1406810/header.jpg?t=1790844190",
       "description": "تعريب كامل للعبة After Us: القوائم والحوارات والنصوص داخل اللعب (423 سطر مترجم).",
-      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (423 سطر مترجم).",
+      "changelog": "الإصدار 1.0.2 — تحديث الترجمة (423 سطر مترجم).",
       "linesCount": 423
     },
     {
