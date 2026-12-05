@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T12:15:56.506Z",
+  "updatedAt": "2026-12-05T12:16:02.027Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -84,14 +84,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine 5 (IoStore)",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "releaseDate": "2026-12-05",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.2/alienrogueincursionee-v1.0.2.haboot",
-      "packSha256": "3de89fb402a8c42714976ec27a4d79c6e44330de9d00425bdaf2feb0d0a96f77",
-      "packSizeBytes": 149407,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.3/alienrogueincursionee-v1.0.3.haboot",
+      "packSha256": "1267d7255cf15381c51cceffe2f0affe531099cf8980ac3663190bf89ef542fe",
+      "packSizeBytes": 150534,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -106,7 +106,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3655390/f1f173c6da589c6e5d96e1ab9da7e21508d7e6d4/library_hero_2x.jpg?t=1765587611",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3655390/0e501987ea970bd9aab9c2959b37f2e442d2079d/header.jpg?t=1765587611",
       "description": "تعريب كامل للعبة AlienRogueIncursionEE: القوائم والحوارات والنصوص داخل اللعب (3,481 سطر مترجم).",
-      "changelog": "الإصدار 1.0.2 — تحديث الترجمة (3,481 سطر مترجم).",
+      "changelog": "الإصدار 1.0.3 — تحديث الترجمة (3,481 سطر مترجم).",
       "linesCount": 3481
     },
     {
