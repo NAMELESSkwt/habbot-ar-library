@@ -1,26 +1,62 @@
+<div dir="rtl" align="center">
+
+<img src="docs/banner.png" alt="حبوتAR" width="820">
+
+### برنامج تعريب الألعاب — يكتشف لعبتك، يثبّت التعريب، وخلاص
+
+**[⬇️ حمّل حبوتAR — آخر إصدار](https://github.com/NAMELESSkwt/habbot-ar-library/releases/latest)**
+
+ويندوز 10 / 11 (64-بت) · مجاني · بدون تثبيت
+
+</div>
+
 <div dir="rtl">
 
-# حبوتAR — تعريب الألعاب
+<img src="docs/home.png" alt="الواجهة الرئيسية" width="100%">
 
-عرّب ألعابك بضغطة وحدة. البرنامج يكتشف ألعابك على الجهاز (Steam و Epic و GOG)، يحمّل التعريب الجاهز ويثبّته مع نسخة احتياطية كاملة، وتقدر تشيل التعريب متى ما بغيت.
+## ليش حبوتAR؟
 
-## ⬇️ التحميل
-
-**[حمّل آخر إصدار من هنا](https://github.com/NAMELESSkwt/habbot-ar-library/releases/latest)** — ملف `HabootAR-…-win64.zip`
-
-1. فك الضغط في أي مجلد.
-2. شغّل `HabootAR.exe`.
-3. اختر لعبتك واضغط «عرّب الآن».
-
-### تحذير ويندوز (SmartScreen)
-البرنامج غير موقّع، فممكن يطلع لك «Windows protected your PC» — اضغط **More info** ثم **Run anyway**.
+- **بضغطة وحدة:** تختار لعبتك وتضغط «عرّب الآن»، والبرنامج يسوي الباقي.
+- **يلقى ألعابك بروحه:** يكتشف الألعاب المثبتة من Steam و Epic و GOG.
+- **آمن:** ياخذ نسخة احتياطية كاملة قبل أي تعديل، ويتأكد من سلامة الملفات (SHA-256).
+- **ترجع اللعبة مثل ما كانت:** «إزالة التعريب» يرجّع ملفات اللعبة الأصلية.
+- **تحديثات تلقائية:** التعريبات الجديدة والتحسينات توصلك من داخل البرنامج.
 
 ## الألعاب المتوفرة
-CONTROL Resonant · Alan Wake · Alan Wake's American Nightmare · SILENT HILL 2 · SILENT HILL: Townfall · Cronos: The New Dawn · Phantom Blade Zero · Blue Prince · Outlast · Alien: Rogue Incursion · After Us · The Alley
 
-التعريبات تتحدث تلقائياً من داخل البرنامج.
+| | | |
+|---|---|---|
+| CONTROL Resonant | Alan Wake | Alan Wake's American Nightmare |
+| SILENT HILL 2 | SILENT HILL: Townfall | Cronos: The New Dawn |
+| Phantom Blade Zero | Blue Prince | Outlast |
+| Alien: Rogue Incursion | After Us | The Alley |
 
----
-هذا المستودع فيه كتالوج التعريبات وحزمها اللي يحمّلها البرنامج تلقائياً (مجلد `catalog` وإصدارات `catalog-v…`).
+<img src="docs/library.png" alt="مكتبة الألعاب" width="100%">
+
+## طريقة التشغيل
+
+1. حمّل ملف `HabootAR-…-win64.zip` من **[صفحة الإصدارات](https://github.com/NAMELESSkwt/habbot-ar-library/releases/latest)**.
+2. فك الضغط في أي مجلد (مثلاً سطح المكتب).
+3. شغّل `HabootAR.exe`.
+4. اختر لعبتك واضغط **«عرّب الآن»**.
+
+### إذا طلع لك تحذير ويندوز
+البرنامج جديد وغير موقّع رقمياً، فممكن يطلع لك تحذير «حمى Windows جهاز الكمبيوتر».
+اضغط **«مزيد من المعلومات»** ثم **«تشغيل على أي حال»**.
+(في ويندوز الإنجليزي: **More info** ثم **Run anyway**)
+
+## أسئلة شائعة
+
+**هل البرنامج مجاني؟** إيه، مجاني بالكامل.
+
+**هل يأثر على حسابي أو ملفات الحفظ؟** لا، يعدّل ملفات النصوص في مجلد اللعبة بس، وما يلمس ملفات الحفظ.
+
+**اللعبة تحدّثت والتعريب راح؟** افتح البرنامج واضغط «عرّب الآن» مرة ثانية.
+
+**أبي أرجع اللعبة إنجليزي؟** اضغط «إزالة التعريب» من صفحة اللعبة.
+
+## واجهتك مشكلة؟
+
+افتح بلاغ من **[هنا](https://github.com/NAMELESSkwt/habbot-ar-library/issues/new)** واكتب اسم اللعبة ووصف المشكلة، ولو تقدر أرفق صورة.
 
 </div>
