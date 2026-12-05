@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:06:52.505Z",
+  "updatedAt": "2026-12-05T02:06:58.311Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -261,14 +261,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine 5 (Dialoc)",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "releaseDate": "2026-12-04",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.2/silent-hill-townfall-v1.0.2.haboot",
-      "packSha256": "c63cf37cdb160c4e5f10cb5e9e34605067272ee592bf80b6f15c2180bb699f10",
-      "packSizeBytes": 132198,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.3/silent-hill-townfall-v1.0.3.haboot",
+      "packSha256": "784d7cf3e04d589e6d5dea39d76bc857bd21f62e47e7a453b12a1c406daede7f",
+      "packSizeBytes": 132192,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -283,7 +283,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1636440/ba12dc2318482d99bb6d7cd161ba18d268955f09/library_hero_2x.jpg?t=1792553312",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1636440/0ed1cb4bc30631f95b92f7f13bb06c15d49b4afa/header.jpg?t=1792553312",
       "description": "تعريب كامل لقواعد نصوص Dialoc وحوارات وقوائم UE5 مع تضمين الخطوط العربية تلقائياً.",
-      "changelog": "الإصدار 1.0.2 — تحديث الترجمة (4,202 سطر مترجم).",
+      "changelog": "الإصدار 1.0.3 — تحديث الترجمة (4,202 سطر مترجم).",
       "linesCount": 4202
     },
     {
