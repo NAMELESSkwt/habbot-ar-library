@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:57:18.397Z",
+  "updatedAt": "2026-12-05T02:57:23.595Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -119,14 +119,14 @@
       ],
       "engine": "RemedyLegacy",
       "engineLabel": "Remedy Alan Wake Engine (صيغة rmdp القديمة ✓)",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "releaseDate": "2026-12-05",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/alan-wakes-american-nightmare-v1.0.1.haboot",
-      "packSha256": "5e385c0b61c24dbaf5a8aa627b5639ce830d490a1751750a7781a01cc4407888",
-      "packSizeBytes": 79044,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.2/alan-wakes-american-nightmare-v1.0.2.haboot",
+      "packSha256": "342ce7f35f1a7fedf86a8068031f568cc78cb172d5f5ead747248af8e699ff96",
+      "packSizeBytes": 79012,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -141,7 +141,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/202750/library_hero_2x.jpg?t=1769717428",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/202750/c776879ae6a5754294b1fe9e18564ac3545e856b/header.jpg?t=1769717428",
       "description": "تعريب كامل للعبة alan wakes american nightmare: القوائم والحوارات والنصوص داخل اللعب (1,703 سطر مترجم).",
-      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (1,703 سطر مترجم).",
+      "changelog": "الإصدار 1.0.2 — تحديث الترجمة (1,703 سطر مترجم).",
       "linesCount": 1703
     },
     {
