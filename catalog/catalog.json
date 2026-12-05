@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:58:06.769Z",
+  "updatedAt": "2026-12-05T02:58:12.266Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -404,14 +404,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine 5 (IoStore)",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "releaseDate": "2026-12-04",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.3/silent-hill-2-v1.0.3.haboot",
-      "packSha256": "3ada9ed212417e386da0263831ea11c140881b09935933a2682442e6158db1ba",
-      "packSizeBytes": 131101,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.4/silent-hill-2-v1.0.4.haboot",
+      "packSha256": "9d6e0ba7c0b0947fa5110ece426d06e47187a3c8e472c9b1f031e6c6b3d184eb",
+      "packSizeBytes": 131061,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -426,7 +426,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124490/library_hero_2x.jpg?t=1744248682",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg?t=1744248682",
       "description": "تعريب شامل لقصة وحوارات وملاحظات وقوائم سايلنت هيل 2 مع خطوط عربية واضحة داخل UE5.",
-      "changelog": "الإصدار 1.0.3 — تحديث الترجمة (4,341 سطر مترجم).",
+      "changelog": "الإصدار 1.0.4 — تحديث الترجمة (4,341 سطر مترجم).",
       "linesCount": 4341
     }
   ]
