@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:57:06.666Z",
+  "updatedAt": "2026-12-05T02:57:12.412Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -49,14 +49,14 @@
       ],
       "engine": "RemedyLegacy",
       "engineLabel": "Remedy Alan Wake Engine (صيغة rmdp القديمة ✓)",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "releaseDate": "2026-12-05",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/alan-wake-v1.0.1.haboot",
-      "packSha256": "00947aa812d076016662e0530f50d874611090c0f4df8a9a571a11834a926e8d",
-      "packSizeBytes": 209099,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.2/alan-wake-v1.0.2.haboot",
+      "packSha256": "7d519129cf5c28253414926a7d3cf9d149784d529d154a75c0c3a453a068a5b4",
+      "packSizeBytes": 209097,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -71,7 +71,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/library_hero_2x.jpg?t=1769717716",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
       "description": "تعريب كامل للعبة Alan Wake: القوائم والحوارات والنصوص داخل اللعب (5,472 سطر مترجم).",
-      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (5,472 سطر مترجم).",
+      "changelog": "الإصدار 1.0.2 — تحديث الترجمة (5,472 سطر مترجم).",
       "linesCount": 5472
     },
     {
