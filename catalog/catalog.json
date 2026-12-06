@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T18:06:05.876Z",
+  "updatedAt": "2026-12-06T23:59:00.816Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "another-crab-s-treasure",
+      "title": "Another Crab's Treasure",
+      "titleAr": "كنز السلطعون الآخر",
+      "steamAppId": "1887840",
+      "folderNames": [
+        "Another Crab's Treasure"
+      ],
+      "engine": "UnityBepInEx",
+      "engineLabel": "Unity + BepInEx (AutoTranslator)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-06",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/another-crab-s-treasure-v1.0.0.haboot",
+      "packSha256": "7433a0de3c01215beea64f677a84092c29c18212c16097a0457a1776325820ec",
+      "packSizeBytes": 185325,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/library_600x900_2x.jpg?t=1785949147",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/library_hero_2x.jpg?t=1785949147",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/header.jpg?t=1785949147",
+      "description": "تعريب كامل للعبة Another Crab's Treasure: القوائم والحوارات والنصوص داخل اللعب (5,055 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (5,055 سطر مترجم).",
+      "linesCount": 5055
+    },
     {
       "id": "call-of-cthulhu",
       "title": "Call of Cthulhu",
