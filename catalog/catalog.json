@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T14:21:35.090Z",
+  "updatedAt": "2026-12-07T15:39:51.719Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "cthulhutca",
+      "title": "CthulhuTCA",
+      "titleAr": "كثولو: الهاوية الكونية",
+      "steamAppId": "2760560",
+      "folderNames": [
+        "CthulhuTCA"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine 5 (IoStore)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-07",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/cthulhutca-v1.0.0.haboot",
+      "packSha256": "c214ddb5bdee4680ccf3ab9e3ea96ec616a41e7d5a5ff5913e07fd91263c694d",
+      "packSizeBytes": 204936,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2760560/6f465bdf26d906714713cbf06abfbef713b9ae3c/library_capsule_2x.jpg?t=1780562041",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2760560/c1f1bb72e44b716e576c06606ee808817fcb4040/library_hero_2x.jpg?t=1780562041",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2760560/ca80a4dcbbe93089a909c45b0952b7bacd9da469/header.jpg?t=1780562041",
+      "description": "تعريب كامل للعبة CthulhuTCA: القوائم والحوارات والنصوص داخل اللعب (5,582 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (5,582 سطر مترجم).",
+      "linesCount": 5582
+    },
     {
       "id": "layers-of-fear",
       "title": "Layers of Fear",
