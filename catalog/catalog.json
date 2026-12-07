@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T23:59:00.816Z",
+  "updatedAt": "2026-12-06T23:59:59.344Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "gris",
+      "title": "GRIS",
+      "titleAr": "غريس",
+      "steamAppId": "683320",
+      "folderNames": [
+        "GRIS"
+      ],
+      "engine": "UnityBepInEx",
+      "engineLabel": "Unity + BepInEx (AutoTranslator)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-06",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/gris-v1.0.0.haboot",
+      "packSha256": "ef92ed8b9dc5c56c2d3310b08d55fbf05ff2235c15c64c42eee8a28a59cc2c40",
+      "packSizeBytes": 2185,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/library_600x900_2x.jpg?t=1759429603",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/library_hero.jpg?t=1759429603",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683320/header.jpg?t=1759429603",
+      "description": "تعريب كامل للعبة GRIS: القوائم والحوارات والنصوص داخل اللعب (77 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (77 سطر مترجم).",
+      "linesCount": 77
+    },
     {
       "id": "another-crab-s-treasure",
       "title": "Another Crab's Treasure",
