@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:39:51.719Z",
+  "updatedAt": "2026-12-07T16:49:26.125Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "will",
+      "title": "WILL",
+      "titleAr": "إرادة",
+      "steamAppId": "3144860",
+      "folderNames": [
+        "WILL"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine 5 (IoStore)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-07",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/will-v1.0.0.haboot",
+      "packSha256": "f6e5a80f7c650b6fa72dd03d3cd5753b1331e4b63e3a3f69c7660ff26d322fdd",
+      "packSizeBytes": 90659,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3144860/d6ab6d2365eb643b0f9bbbc32c5439e375a4aa3b/library_capsule_2x.jpg?t=1781118407",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3144860/0570720f5d58259d6faeee0b3a8515d24ef99aca/library_hero_2x.jpg?t=1781118407",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3144860/3fb15b767ff7a032ddd81661c2791e056badfd00/header.jpg?t=1781118407",
+      "description": "تعريب كامل للعبة WILL: القوائم والحوارات والنصوص داخل اللعب (2,004 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (2,004 سطر مترجم).",
+      "linesCount": 2004
+    },
     {
       "id": "cthulhutca",
       "title": "CthulhuTCA",
