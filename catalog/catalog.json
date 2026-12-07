@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T01:11:15.347Z",
+  "updatedAt": "2026-12-07T10:18:49.224Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "blair-witch",
+      "title": "Blair Witch",
+      "titleAr": "ساحرة بلير",
+      "steamAppId": "1092660",
+      "folderNames": [
+        "Blair Witch"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-07",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/blair-witch-v1.0.0.haboot",
+      "packSha256": "65799c19f410852346a3689dc1d3e68f3752d64ae56b182d3a617fbd2502f460",
+      "packSizeBytes": 94296,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092660/9c53360eb4f31944e280e7ef7b50b2d7b98a7155/library_capsule_2x.jpg?t=1773944489",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092660/d4f2a06fd90369f80248ba37437ec52a788b0e91/library_hero_2x.jpg?t=1773944489",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092660/b16e513ad013f176e24a8d66f2c3ff55d1d9668a/header.jpg?t=1773944489",
+      "description": "تعريب كامل للعبة Blair Witch: القوائم والحوارات والنصوص داخل اللعب (3,245 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (3,245 سطر مترجم).",
+      "linesCount": 3245
+    },
     {
       "id": "little-nightmares",
       "title": "Little Nightmares",
