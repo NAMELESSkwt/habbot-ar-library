@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T12:30:15.455Z",
+  "updatedAt": "2026-12-09T12:30:22.175Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "true-virus",
+      "title": "True Virus",
+      "titleAr": "الفيروس الحقيقي",
+      "steamAppId": "1514900",
+      "folderNames": [
+        "True Virus"
+      ],
+      "engine": "UnityBepInEx",
+      "engineLabel": "Unity + BepInEx (AutoTranslator)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": false,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/true-virus-v1.0.0.haboot",
+      "packSha256": "3c1fc1d24f715704bc7006d9a849d0e14219b67a0c403df87d81cf1ff26df2c5",
+      "packSizeBytes": 41293,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1514900/library_600x900_2x.jpg?t=1711126610",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1514900/library_hero.jpg?t=1711126610",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1514900/header.jpg?t=1711126610",
+      "description": "تعريب كامل للعبة True Virus: القوائم والحوارات والنصوص داخل اللعب (1,802 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 1802
+    },
     {
       "id": "ori-and-the-blind-forest",
       "title": "Ori and the Blind Forest",
