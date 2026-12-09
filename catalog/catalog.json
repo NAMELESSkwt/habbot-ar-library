@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:51:36.288Z",
+  "updatedAt": "2026-12-09T11:51:43.254Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "the-evil-within",
+      "title": "The Evil Within",
+      "titleAr": "الشر الكامن",
+      "steamAppId": "268050",
+      "folderNames": [
+        "TheEvilWithin"
+      ],
+      "engine": "idTech5",
+      "engineLabel": "id Tech 5 (The Evil Within / Tango)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": false,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/the-evil-within-v1.0.0.haboot",
+      "packSha256": "2b109f0e237a2231790cacc35e52a3e573d09137825452591c62b32708422575",
+      "packSizeBytes": 135879,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268050/library_600x900_2x.jpg?t=1750783780",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268050/library_hero_2x.jpg?t=1750783780",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268050/header.jpg?t=1750783780",
+      "description": "تعريب كامل للعبة The Evil Within: القوائم والحوارات والنصوص داخل اللعب (4,793 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 4793
+    },
     {
       "id": "observer-system-redux",
       "title": "Observer: System Redux",
