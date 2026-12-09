@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:51:43.254Z",
+  "updatedAt": "2026-12-09T11:51:50.693Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "the-evil-within-2",
+      "title": "The Evil Within 2",
+      "titleAr": "الشر الكامن 2",
+      "steamAppId": "601430",
+      "folderNames": [
+        "TheEvilWithin2"
+      ],
+      "engine": "STEM",
+      "engineLabel": "Tango STEM Engine (.ptr / .pkr ✓)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": false,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/the-evil-within-2-v1.0.0.haboot",
+      "packSha256": "6c63a99ba01c4e160c98b87f13fb8fcbd5dc48c915210e0ff0d19c0a81f18259",
+      "packSizeBytes": 177833,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601430/library_600x900_2x.jpg?t=1750783701",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601430/library_hero_2x.jpg?t=1750783701",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601430/header.jpg?t=1750783701",
+      "description": "تعريب كامل للعبة The Evil Within 2: القوائم والحوارات والنصوص داخل اللعب (5,695 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 5695
+    },
     {
       "id": "the-evil-within",
       "title": "The Evil Within",
