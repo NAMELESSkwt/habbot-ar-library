@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:28:40.076Z",
+  "updatedAt": "2026-12-09T03:28:52.597Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -784,14 +784,14 @@
       ],
       "engine": "Northlight",
       "engineLabel": "Remedy Northlight (مدعوم مباشرة ✓)",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "releaseDate": "2026-12-04",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.4/control-resonant-v1.0.4.haboot",
-      "packSha256": "ffceb592977f7d58d85e5bfb347b1e184af5d4a5343e487aba721c162f3e8419",
-      "packSizeBytes": 946989,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.5/control-resonant-v1.0.5.haboot",
+      "packSha256": "cb78f6fc2efb58f6981d8f1c02fbac1cca2b530601176c63a481f9a3fb60a94a",
+      "packSizeBytes": 946982,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -806,7 +806,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/6800d1c970b28815caa97e694ce811ca090f82e2/library_hero_2x.jpg?t=1795010502",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/1e0c76e4253d347bb1304c3f213570251d924edf/header.jpg?t=1795010502",
       "description": "تعريب كامل للعبة CONTROL Resonant: القوائم والحوارات والنصوص داخل اللعب (27,119 سطر مترجم).",
-      "changelog": "الإصدار 1.0.4 — تحديث الترجمة (27,119 سطر مترجم).",
+      "changelog": "الإصدار 1.0.5 — تحديث الترجمة (27,119 سطر مترجم).",
       "linesCount": 27119
     },
     {
