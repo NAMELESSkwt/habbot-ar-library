@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:26:39.757Z",
+  "updatedAt": "2026-12-09T13:26:48.590Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -189,14 +189,14 @@
       ],
       "engine": "UnityBepInEx",
       "engineLabel": "Unity + BepInEx (AutoTranslator)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-09",
       "isNew": true,
       "verified": false,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/ori-and-the-blind-forest-definitive-edition-v1.0.0.haboot",
-      "packSha256": "c49d819db58935dc4ecfe33c84150ec0ed2541a5ca2f3cbdda510eb852ef594b",
-      "packSizeBytes": 16366,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/ori-and-the-blind-forest-definitive-edition-v1.0.1.haboot",
+      "packSha256": "2943cde8449c1be95f370a875ce00c6a695328c5ec527006c6f11f879c8660dd",
+      "packSizeBytes": 25473,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -211,8 +211,8 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/387290/library_hero.jpg?t=1701967651",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/387290/header.jpg?t=1701967651",
       "description": "تعريب كامل للعبة Ori and the Blind Forest: Definitive Edition: القوائم والحوارات والنصوص داخل اللعب (528 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
-      "linesCount": 528
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (965 سطر مترجم).",
+      "linesCount": 965
     },
     {
       "id": "the-evil-within-2",
