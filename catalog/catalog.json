@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T12:30:22.175Z",
+  "updatedAt": "2026-12-09T12:30:29.567Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "lost-in-anomaly",
+      "title": "Lost in Anomaly",
+      "titleAr": "تائه في الشذوذ",
+      "steamAppId": "3312020",
+      "folderNames": [
+        "Lost in Anomaly"
+      ],
+      "engine": "UnityBepInEx",
+      "engineLabel": "Unity + BepInEx (AutoTranslator)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": false,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/lost-in-anomaly-v1.0.0.haboot",
+      "packSha256": "aff847d6ce7e8b4ebd4394d3c879087ada98ac251e889d46d5ed31759d31aa45",
+      "packSizeBytes": 8304,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3312020/379332e50e790e37d3ff1b8fdef306393f1366c5/library_600x900_2x.jpg?t=1788559291",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3312020/8b53d422d98a0e8f26c34717c461e4ba0125b653/library_hero_2x.jpg?t=1788559291",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3312020/header.jpg?t=1788559291",
+      "description": "تعريب كامل للعبة Lost in Anomaly: القوائم والحوارات والنصوص داخل اللعب (266 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 266
+    },
     {
       "id": "true-virus",
       "title": "True Virus",
