@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:26:42.263Z",
+  "updatedAt": "2026-12-09T03:26:50.494Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -119,14 +119,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-07",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/the-medium-v1.0.0.haboot",
-      "packSha256": "f5cec061ed0ff7fa0ff5e768c1b90dcee19471b51a5555f15a80763ffcab573a",
-      "packSizeBytes": 97573,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/the-medium-v1.0.1.haboot",
+      "packSha256": "62316357ff36efde859c5fe99c66e674299e96ad833c37eab3e765c99eecd9be",
+      "packSizeBytes": 97556,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -141,7 +141,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1293160/01e68bcf9e6dbc517cf2bf27eb2c65676fcb61cd/library_hero_2x.jpg?t=1773944502",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1293160/ff6a1eb4fdcfc69e2f89dcdece51817be3a9d319/header.jpg?t=1773944502",
       "description": "تعريب كامل للعبة The Medium: القوائم والحوارات والنصوص داخل اللعب (2,969 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (2,969 سطر مترجم).",
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (2,969 سطر مترجم).",
       "linesCount": 2969
     },
     {
