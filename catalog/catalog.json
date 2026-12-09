@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:27:48.771Z",
+  "updatedAt": "2026-12-09T03:27:57.329Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -399,14 +399,14 @@
       ],
       "engine": "Zouna",
       "engineLabel": "Asobo Zouna Engine",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-07",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/a-plague-tale-innocence-v1.0.0.haboot",
-      "packSha256": "e904cb6212ecab8ac28dff74ba99ae4535659446a0cfa5f52ee9e509ce8dba17",
-      "packSizeBytes": 269193,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/a-plague-tale-innocence-v1.0.1.haboot",
+      "packSha256": "212f150ed06c2aa2796812a5198d026e59875ca810ac05051777b36300a0c5e4",
+      "packSizeBytes": 269055,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -421,7 +421,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/library_hero.jpg?t=1784712345",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg?t=1784712345",
       "description": "تعريب كامل للعبة A Plague Tale Innocence: القوائم والحوارات والنصوص داخل اللعب (11,505 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (11,505 سطر مترجم).",
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (11,505 سطر مترجم).",
       "linesCount": 11505
     },
     {
