@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:27:57.329Z",
+  "updatedAt": "2026-12-09T03:28:06.158Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -434,14 +434,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-07",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/blair-witch-v1.0.0.haboot",
-      "packSha256": "65799c19f410852346a3689dc1d3e68f3752d64ae56b182d3a617fbd2502f460",
-      "packSizeBytes": 94296,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/blair-witch-v1.0.1.haboot",
+      "packSha256": "055e801a9243297f08efbdbc583ab74dacd03c7d5ecfa2d4dfa2ad2045ac915e",
+      "packSizeBytes": 94288,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -456,8 +456,8 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092660/d4f2a06fd90369f80248ba37437ec52a788b0e91/library_hero_2x.jpg?t=1773944489",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092660/b16e513ad013f176e24a8d66f2c3ff55d1d9668a/header.jpg?t=1773944489",
       "description": "تعريب كامل للعبة Blair Witch: القوائم والحوارات والنصوص داخل اللعب (3,245 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (3,245 سطر مترجم).",
-      "linesCount": 3245
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (3,246 سطر مترجم).",
+      "linesCount": 3246
     },
     {
       "id": "little-nightmares",
