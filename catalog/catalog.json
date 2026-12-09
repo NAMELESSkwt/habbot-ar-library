@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:27:06.063Z",
+  "updatedAt": "2026-12-09T03:27:16.325Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -224,14 +224,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine 5 (IoStore)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-07",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/cthulhutca-v1.0.0.haboot",
-      "packSha256": "c214ddb5bdee4680ccf3ab9e3ea96ec616a41e7d5a5ff5913e07fd91263c694d",
-      "packSizeBytes": 204936,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/cthulhutca-v1.0.1.haboot",
+      "packSha256": "d1972bdfff42091b324c8db17ada00143624f073128853663f7369bd14b6f0f8",
+      "packSizeBytes": 204714,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -246,8 +246,8 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2760560/c1f1bb72e44b716e576c06606ee808817fcb4040/library_hero_2x.jpg?t=1780562041",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2760560/ca80a4dcbbe93089a909c45b0952b7bacd9da469/header.jpg?t=1780562041",
       "description": "تعريب كامل للعبة CthulhuTCA: القوائم والحوارات والنصوص داخل اللعب (5,582 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (5,582 سطر مترجم).",
-      "linesCount": 5582
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (5,583 سطر مترجم).",
+      "linesCount": 5583
     },
     {
       "id": "layers-of-fear",
