@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:30:19.426Z",
+  "updatedAt": "2026-12-09T11:50:55.862Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "the-lightkeeper",
+      "title": "The Lightkeeper",
+      "titleAr": "حارس المنارة",
+      "steamAppId": "3612850",
+      "folderNames": [
+        "The Lightkeeper"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine 5 (IoStore)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/the-lightkeeper-v1.0.0.haboot",
+      "packSha256": "0393c8b4b0d9d8f3b7bb4bcf40a3a0ad8833dbc2fc074ee7df34c1986e105696",
+      "packSizeBytes": 17862,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3612850/4dd9fd82a2d63d9629c93224af38f5ddfcab8d9b/library_600x900_2x.jpg?t=1787131642",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3612850/3e83bb6ab32aa80a786234f98279d09fa636c271/library_hero_2x.jpg?t=1787131642",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3612850/7a1732587635cfa08d3b18ccd70dc665588a2cc1/header.jpg?t=1787131642",
+      "description": "تعريب كامل للعبة The Lightkeeper: القوائم والحوارات والنصوص داخل اللعب (778 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 778
+    },
     {
       "id": "quantumbreak",
       "title": "QuantumBreak",
