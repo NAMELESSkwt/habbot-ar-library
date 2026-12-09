@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:29:31.606Z",
+  "updatedAt": "2026-12-09T03:29:40.697Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -963,14 +963,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine 5 (IoStore)",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "releaseDate": "2026-12-04",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.6/cronos-the-new-dawn-v1.0.6.haboot",
-      "packSha256": "391f5c7fce3671d931eb864be2b740cbb4e8ae65a7cc2bef76b08a0f2cb4aeb6",
-      "packSizeBytes": 207707,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.7/cronos-the-new-dawn-v1.0.7.haboot",
+      "packSha256": "cd2275de3d2c231f01088531795fcf5b9a707b2c1b3fbf941845cea029ac3c5b",
+      "packSizeBytes": 207818,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -985,7 +985,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101960/643b8876025883322989e25adeca81f28dce7624/library_hero_2x.jpg?t=1794824819",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101960/d1dc7b5559d7ed576e5b094fe57fdb9c78a607cb/header_alt_assets_5.jpg?t=1794824819",
       "description": "تعريب كامل للقوائم والحوارات والملفات مع دعم خطوط UE5 العربية ومحاذاة واجهة اللعبة.",
-      "changelog": "الإصدار 1.0.6 — تحديث الترجمة (5,463 سطر مترجم).",
+      "changelog": "الإصدار 1.0.7 — تحديث الترجمة (5,463 سطر مترجم).",
       "linesCount": 5463
     },
     {
