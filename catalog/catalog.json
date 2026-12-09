@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T12:30:29.567Z",
+  "updatedAt": "2026-12-09T12:30:36.131Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "no-visitors-allowed",
+      "title": "No Visitors Allowed",
+      "titleAr": "ممنوع الزوار",
+      "steamAppId": "4811080",
+      "folderNames": [
+        "No Visitors Allowed"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine 5 (IoStore)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": false,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/no-visitors-allowed-v1.0.0.haboot",
+      "packSha256": "7c994d91bc66932542ed32d0908e9424e9e7c7e5daf7a9b0ab48ef77c9b17922",
+      "packSizeBytes": 11570,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4811080/09422e35e048769792518d23debdf72565330341/library_capsule_2x.jpg?t=1795329046",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4811080/4e3c1bc6fddb7c95f6a18a5037199361091d3cca/library_hero_2x.jpg?t=1795329046",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4811080/ab006dbf06247bc3e6701e9ef3b7d912826eee37/header.jpg?t=1795329046",
+      "description": "تعريب كامل للعبة No Visitors Allowed: القوائم والحوارات والنصوص داخل اللعب (615 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 615
+    },
     {
       "id": "lost-in-anomaly",
       "title": "Lost in Anomaly",
