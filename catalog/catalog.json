@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:26:58.217Z",
+  "updatedAt": "2026-12-09T03:27:06.063Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -189,14 +189,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine 5 (IoStore)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-07",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/will-v1.0.0.haboot",
-      "packSha256": "f6e5a80f7c650b6fa72dd03d3cd5753b1331e4b63e3a3f69c7660ff26d322fdd",
-      "packSizeBytes": 90659,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/will-v1.0.1.haboot",
+      "packSha256": "2784f852e5eb4887685381dc457eb7a54e1d170f67ddbaded931cf112221267a",
+      "packSizeBytes": 90591,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -211,7 +211,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3144860/0570720f5d58259d6faeee0b3a8515d24ef99aca/library_hero_2x.jpg?t=1781118407",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3144860/3fb15b767ff7a032ddd81661c2791e056badfd00/header.jpg?t=1781118407",
       "description": "تعريب كامل للعبة WILL: القوائم والحوارات والنصوص داخل اللعب (2,004 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (2,004 سطر مترجم).",
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (2,004 سطر مترجم).",
       "linesCount": 2004
     },
     {
