@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:26:34.093Z",
+  "updatedAt": "2026-12-09T03:26:42.263Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -84,14 +84,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-07",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/the-midnight-walk-v1.0.0.haboot",
-      "packSha256": "1a34d0a9ceb68cdca9d1271c9cc812dbebfd0a7ace56889cba9575e5bd690a76",
-      "packSizeBytes": 68031,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/the-midnight-walk-v1.0.1.haboot",
+      "packSha256": "3c009c2cbf918ea0560fea54b308932bba3419a9aad0bcbbc9f6799512040b77",
+      "packSizeBytes": 68041,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -106,7 +106,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2863640/library_hero_2x.jpg?t=1796653695",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2863640/header.jpg?t=1796653695",
       "description": "تعريب كامل للعبة The Midnight Walk: القوائم والحوارات والنصوص داخل اللعب (2,338 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (2,338 سطر مترجم).",
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (2,338 سطر مترجم).",
       "linesCount": 2338
     },
     {
