@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:28:14.929Z",
+  "updatedAt": "2026-12-09T03:28:23.197Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -574,14 +574,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-05",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/call-of-cthulhu-v1.0.0.haboot",
-      "packSha256": "88ca036c35b978dd9cc8cf45265c4660c5705f13fd84144c8ed47d040e1410bd",
-      "packSizeBytes": 289648,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/call-of-cthulhu-v1.0.1.haboot",
+      "packSha256": "42badfa2f8a922046996d1bc49d6c99d976b98b9e03b424f3cf1b05b279b8c35",
+      "packSizeBytes": 289572,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -596,7 +596,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/399810/library_hero.jpg?t=1728650289",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/399810/header.jpg?t=1728650289",
       "description": "تعريب كامل للعبة Call of Cthulhu: القوائم والحوارات والنصوص داخل اللعب (9,732 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (9,732 سطر مترجم).",
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (9,732 سطر مترجم).",
       "linesCount": 9732
     },
     {
