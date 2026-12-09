@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T02:16:57.332Z",
+  "updatedAt": "2026-12-09T03:26:14.356Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -14,14 +14,14 @@
       ],
       "engine": "UnityBepInEx",
       "engineLabel": "Unity + BepInEx (AutoTranslator)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-09",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/moon-sweepers-v1.0.0.haboot",
-      "packSha256": "208f2f3140cf191b96a4a2c155481ba2fc39a41462a67462c6adc36a0546936b",
-      "packSizeBytes": 60687,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/moon-sweepers-v1.0.1.haboot",
+      "packSha256": "db2cbc5450728697cca6192067b51e7386a49b9b7dcea431735e0aad0134b20d",
+      "packSizeBytes": 57177,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -36,8 +36,8 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5335510/96be25d2fcd970087569af58184ede859f213256/library_hero_2x.jpg?t=1795596232",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/header.jpg?t=1795596232",
       "description": "تعريب كامل للعبة Moon Sweepers: القوائم والحوارات والنصوص داخل اللعب (2,675 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (2,675 سطر مترجم).",
-      "linesCount": 2675
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (2,437 سطر مترجم).",
+      "linesCount": 2437
     },
     {
       "id": "thymesia",
