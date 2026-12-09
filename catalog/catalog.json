@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:51:15.673Z",
+  "updatedAt": "2026-12-09T11:51:22.342Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "silver-pines",
+      "title": "Silver Pines",
+      "titleAr": "الصنوبر الفضي",
+      "steamAppId": "2333000",
+      "folderNames": [
+        "Silver Pines"
+      ],
+      "engine": "Unity",
+      "engineLabel": "Unity Engine",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": false,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/silver-pines-v1.0.0.haboot",
+      "packSha256": "e3714817515f220c855146e6865bfa13c34298fb1f151225be5f5cff30326c35",
+      "packSizeBytes": 99464,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/d3ec5903e61ed810ba94c7c1c75bfbefbb9de010/library_capsule_2x.jpg?t=1793974979",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/7d565566eef76dd24e0b89b704cec102ed97b894/library_hero_2x.jpg?t=1793974979",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/2ce661be5b6e60b8fcc92ecdf3f9dc2dca2a9037/header.jpg?t=1793974979",
+      "description": "تعريب كامل للعبة Silver Pines: القوائم والحوارات والنصوص داخل اللعب (3,409 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 3409
+    },
     {
       "id": "paragnosia",
       "title": "Paragnosia",
