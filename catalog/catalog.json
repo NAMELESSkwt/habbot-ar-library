@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:51:02.744Z",
+  "updatedAt": "2026-12-09T11:51:09.435Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "mouse-p-i-for-hire",
+      "title": "MOUSE: P.I. For Hire",
+      "titleAr": "ماوس: محقق للإيجار",
+      "steamAppId": "2416450",
+      "folderNames": [
+        "MOUSE"
+      ],
+      "engine": "UnityBepInEx",
+      "engineLabel": "Unity + BepInEx (AutoTranslator)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/mouse-p-i-for-hire-v1.0.0.haboot",
+      "packSha256": "a4037fa109c88e8152782106fa698f9c7b9ee1eda92b51d4d300f862f94f3326",
+      "packSizeBytes": 218369,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900_2x.jpg?t=1796331753",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1fca4058204d34719f8f8e8b7caf3bf494ef01b7/library_hero_2x.jpg?t=1796331753",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg?t=1796331753",
+      "description": "تعريب كامل للعبة MOUSE: P.I. For Hire: القوائم والحوارات والنصوص داخل اللعب (5,953 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 5953
+    },
     {
       "id": "still-wakes-the-deep",
       "title": "Still Wakes the Deep",
