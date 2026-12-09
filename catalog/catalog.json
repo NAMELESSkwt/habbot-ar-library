@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:27:16.325Z",
+  "updatedAt": "2026-12-09T03:27:24.073Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -259,14 +259,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine 5 (IoStore)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-07",
       "isNew": true,
       "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/layers-of-fear-v1.0.0.haboot",
-      "packSha256": "c2e9675e1d6295a13128c09e09bdb174411a2e0a47a6334d96f7add12108644c",
-      "packSizeBytes": 156874,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/layers-of-fear-v1.0.1.haboot",
+      "packSha256": "c64039e568c9d4d4b3e431da4a86ab8205f5cad45b2fb4e039c6c39f939ca108",
+      "packSizeBytes": 156817,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -281,7 +281,7 @@
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946700/library_hero_2x.jpg?t=1773944498",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946700/ef7fe3781df901152466637907c583426c5ff473/header.jpg?t=1773944498",
       "description": "تعريب كامل للعبة Layers of Fear: القوائم والحوارات والنصوص داخل اللعب (4,306 سطر مترجم).",
-      "changelog": "الإصدار 1.0.0 — أول إصدار (4,306 سطر مترجم).",
+      "changelog": "الإصدار 1.0.1 — تحديث الترجمة (4,306 سطر مترجم).",
       "linesCount": 4306
     },
     {
