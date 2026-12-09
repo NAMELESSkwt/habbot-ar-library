@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:51:22.342Z",
+  "updatedAt": "2026-12-09T11:51:29.610Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "the-callisto-protocol",
+      "title": "The Callisto Protocol",
+      "titleAr": "بروتوكول كاليستو",
+      "steamAppId": "1544020",
+      "folderNames": [
+        "The Callisto Protocol"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine 5 (IoStore)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": false,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/the-callisto-protocol-v1.0.0.haboot",
+      "packSha256": "0e679a847788b897ce80000c91dccf218483f5e5cf845433ecb20c041a74f410",
+      "packSizeBytes": 117271,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1544020/library_600x900_2x.jpg?t=1760331403",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1544020/library_hero_2x.jpg?t=1760331403",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1544020/header.jpg?t=1760331403",
+      "description": "تعريب كامل للعبة The Callisto Protocol: القوائم والحوارات والنصوص داخل اللعب (4,410 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 4410
+    },
     {
       "id": "silver-pines",
       "title": "Silver Pines",
