@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:51:50.693Z",
+  "updatedAt": "2026-12-09T12:30:09.096Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "ori-and-the-blind-forest-definitive-edition",
+      "title": "Ori and the Blind Forest: Definitive Edition",
+      "titleAr": "أوري والغابة العمياء: النسخة النهائية",
+      "steamAppId": "387290",
+      "folderNames": [
+        "Ori DE"
+      ],
+      "engine": "UnityBepInEx",
+      "engineLabel": "Unity + BepInEx (AutoTranslator)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": false,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/ori-and-the-blind-forest-definitive-edition-v1.0.0.haboot",
+      "packSha256": "c49d819db58935dc4ecfe33c84150ec0ed2541a5ca2f3cbdda510eb852ef594b",
+      "packSizeBytes": 16366,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/387290/library_600x900_2x.jpg?t=1701967651",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/387290/library_hero.jpg?t=1701967651",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/387290/header.jpg?t=1701967651",
+      "description": "تعريب كامل للعبة Ori and the Blind Forest: Definitive Edition: القوائم والحوارات والنصوص داخل اللعب (528 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 528
+    },
     {
       "id": "the-evil-within-2",
       "title": "The Evil Within 2",
