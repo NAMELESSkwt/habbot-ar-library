@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:51:29.610Z",
+  "updatedAt": "2026-12-09T11:51:36.288Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "observer-system-redux",
+      "title": "Observer: System Redux",
+      "titleAr": "المراقب: سيستم ريدكس",
+      "steamAppId": "1386900",
+      "folderNames": [
+        "Observer System Redux"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": false,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/observer-system-redux-v1.0.0.haboot",
+      "packSha256": "59a616d1e3361dfb28af85dd1a6c6905b0110ef3f786e17e78f361b5dcd1f8a3",
+      "packSizeBytes": 153401,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1386900/1f1224333d30f5f88914cda03d6a382c8745cf64/library_capsule_2x.jpg?t=1773944484",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1386900/72063594ff2387b8743fc41a0cc27491013540f0/library_hero_2x.jpg?t=1773944484",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1386900/fb133e0575782af06469d8e53ef0e6271153ecb6/header.jpg?t=1773944484",
+      "description": "تعريب كامل للعبة Observer: System Redux: القوائم والحوارات والنصوص داخل اللعب (3,927 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 3927
+    },
     {
       "id": "the-callisto-protocol",
       "title": "The Callisto Protocol",
