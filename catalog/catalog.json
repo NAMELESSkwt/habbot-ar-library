@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:50:55.862Z",
+  "updatedAt": "2026-12-09T11:51:02.744Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
+    {
+      "id": "still-wakes-the-deep",
+      "title": "Still Wakes the Deep",
+      "titleAr": "يقظة الأعماق",
+      "steamAppId": "1622910",
+      "folderNames": [
+        "Still Wakes the Deep"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine 5 (IoStore)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-09",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/still-wakes-the-deep-v1.0.0.haboot",
+      "packSha256": "76a53f23bb6ce7a52147042cc597818df709c11dcea679bad51c49536dbe4948",
+      "packSizeBytes": 188662,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1622910/01a4cdefbb49b0dc536d3868887f19d746e63eaa/library_600x900_2x.jpg?t=1786719937",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1622910/fa4bd4f388aca9262ea9063576bda3c37c1952fe/library_hero_2x.jpg?t=1786719937",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1622910/4922a49a07bf4f8eb23c33571e723d69de5dc5fb/header.jpg?t=1786719937",
+      "description": "تعريب كامل للعبة Still Wakes the Deep: القوائم والحوارات والنصوص داخل اللعب (8,373 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول نسخة من التعريب.",
+      "linesCount": 8373
+    },
     {
       "id": "the-lightkeeper",
       "title": "The Lightkeeper",
