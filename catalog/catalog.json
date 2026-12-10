@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T02:13:24.326Z",
+  "updatedAt": "2026-12-10T02:17:39.699Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "games": [
@@ -14,14 +14,14 @@
       ],
       "engine": "Unity",
       "engineLabel": "Unity Engine",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12-10",
       "isNew": true,
       "verified": false,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/tainted-grail-the-fall-of-avalon-v1.0.0.haboot",
-      "packSha256": "2c1c6a7b4064ff94a109616c8fa6e5b1f7c4fcddbd72b458b08ed165e78fb361",
-      "packSizeBytes": 2059640,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.1/tainted-grail-the-fall-of-avalon-v1.0.1.haboot",
+      "packSha256": "e63baadc1570a4d91ea7c81c12a90e7b2b40192e9e194536f72f4464598734c3",
+      "packSizeBytes": 2060093,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -35,9 +35,9 @@
       "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466060/afc0255af84e9c6c0ea6f7578251eb58507eb519/library_600x900_2x.jpg?t=1793295003",
       "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466060/library_hero_2x.jpg?t=1793295003",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466060/5660590ed7a97a0e2dddf20fd7a83379e23b7231/header.jpg?t=1793295003",
-      "description": "تعريب كامل للعبة Tainted Grail: The Fall of Avalon: القوائم والحوارات والمهام والنصوص داخل اللعب (54,834 سطر مترجم).",
-      "changelog": "الإصدار الأول.",
-      "linesCount": 54834
+      "description": "تعريب كامل للعبة Tainted Grail: The Fall of Avalon: القوائم والحوارات والمهام والنصوص داخل اللعب (54,835 سطر مترجم).",
+      "changelog": "ترجمة مذكرة أونيل (آخر سطر كان بالإنجليزي) — التعريب صار كامل 100%.",
+      "linesCount": 54835
     },
     {
       "id": "ori-and-the-will-of-the-wisps",
