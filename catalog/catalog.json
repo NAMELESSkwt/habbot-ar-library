@@ -1,10 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T03:20:19.087Z",
+  "updatedAt": "2026-12-11T06:30:25.557Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
   "games": [
+    {
+      "id": "lempo",
+      "title": "Lempo",
+      "titleAr": "ليمبو",
+      "steamAppId": "1891620",
+      "folderNames": [
+        "Lempo"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-11",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/lempo-v1.0.0.haboot",
+      "packSha256": "055fba37f293d78db22d2e97ca29a4d7a8e416b0db5960cf4ca16409891713b7",
+      "packSizeBytes": 52698,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1891620/library_600x900_2x.jpg?t=1748596552",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1891620/library_hero_2x.jpg?t=1748596552",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1891620/header.jpg?t=1748596552",
+      "description": "تعريب كامل للعبة Lempo: القوائم والحوارات والنصوص داخل اللعب (1,163 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (1,163 سطر مترجم).",
+      "linesCount": 1163
+    },
     {
       "id": "tainted-grail-the-fall-of-avalon",
       "title": "Tainted Grail: The Fall of Avalon",
