@@ -1,10 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:30:25.557Z",
+  "updatedAt": "2026-12-11T06:30:50.379Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
   "games": [
+    {
+      "id": "fobiastdinfnahotel",
+      "title": "FobiaStDinfnaHotel",
+      "titleAr": "فوبيا: القدر المصيري في الفندق",
+      "steamAppId": "1298140",
+      "folderNames": [
+        "FobiaStDinfnaHotel"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-11",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/fobiastdinfnahotel-v1.0.0.haboot",
+      "packSha256": "aaaa0efe5d47444ad1cfda3794a44a35965831f31e4a500af802888f71a43ae2",
+      "packSizeBytes": 64383,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1298140/library_600x900_2x.jpg?t=1725487910",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1298140/library_hero.jpg?t=1725487910",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1298140/header.jpg?t=1725487910",
+      "description": "تعريب كامل للعبة FobiaStDinfnaHotel: القوائم والحوارات والنصوص داخل اللعب (1,864 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (1,864 سطر مترجم).",
+      "linesCount": 1864
+    },
     {
       "id": "lempo",
       "title": "Lempo",
