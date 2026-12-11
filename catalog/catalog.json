@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T22:45:00.944Z",
+  "updatedAt": "2026-12-11T02:02:43.416Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
@@ -50,14 +50,14 @@
       ],
       "engine": "Unity",
       "engineLabel": "Unity Engine",
-      "version": "1.0.4",
-      "releaseDate": "2026-12-09",
+      "version": "1.0.5",
+      "releaseDate": "2026-12-11",
       "isNew": true,
-      "verified": false,
+      "verified": true,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.4/ori-and-the-will-of-the-wisps-v1.0.4.haboot",
-      "packSha256": "fedba16bfefad77d3441bd56e8978b88e1391ba509ecc8fbbf886f6e51da012a",
-      "packSizeBytes": 79308,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.5/ori-and-the-will-of-the-wisps-v1.0.5.haboot",
+      "packSha256": "9225e7a1962d8f6f53182d125c7215208f57ce5e7a68bfd461ca1b1a061bc54c",
+      "packSizeBytes": 82983,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -73,7 +73,7 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1057090/header.jpg?t=1759530749",
       "description": "تعريب كامل للعبة Ori and the Will of the Wisps: القوائم والحوارات والنصوص داخل اللعب (2,350 سطر مترجم). يحتاج حبوتAR 2.4.6 أو أحدث، وخلّ لغة اللعبة English.",
       "changelog": "تصحيح كلمات إنجليزية بقت بدون ترجمة (hey، hmm، Oh…).",
-      "linesCount": 2350
+      "linesCount": 2470
     },
     {
       "id": "no-visitors-allowed",
