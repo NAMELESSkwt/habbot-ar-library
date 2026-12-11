@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:30:50.379Z",
+  "updatedAt": "2026-12-11T06:55:01.103Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
@@ -435,14 +435,14 @@
       ],
       "engine": "Unreal",
       "engineLabel": "Unreal Engine 5 (IoStore)",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "releaseDate": "2026-12-09",
       "isNew": true,
       "verified": false,
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.2/the-callisto-protocol-v1.0.2.haboot",
-      "packSha256": "47297476f5f2f23dcb8dfe83f2fe596aba1d95ef7d524ffe0c04c2d8ef9257d3",
-      "packSizeBytes": 117260,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.3/the-callisto-protocol-v1.0.3.haboot",
+      "packSha256": "b9cc48dce6de8e1afdeb23b5c3584fdd2ed308f7b256be89127acc3a40d5fd5b",
+      "packSizeBytes": 213256,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -458,7 +458,7 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1544020/header.jpg?t=1760331403",
       "description": "تعريب كامل للعبة The Callisto Protocol: القوائم والحوارات والنصوص داخل اللعب (4,410 سطر مترجم).",
       "changelog": "تصحيح كلمات إنجليزية بقت بدون ترجمة (hey، hmm، Oh…).",
-      "linesCount": 4410
+      "linesCount": 9336
     },
     {
       "id": "silver-pines",
