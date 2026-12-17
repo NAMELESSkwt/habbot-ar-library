@@ -1,10 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T07:25:10.300Z",
+  "updatedAt": "2026-12-17T04:47:37.661Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
   "games": [
+    {
+      "id": "project-tower",
+      "title": "Project Tower",
+      "titleAr": "مشروع البرج",
+      "steamAppId": "2242970",
+      "folderNames": [
+        "Project Tower"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine 5 (IoStore)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-17",
+      "isNew": true,
+      "verified": true,
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/project-tower-v1.0.0.haboot",
+      "packSha256": "362183fe5f84e9e6cc93bae58ed4b04220ce4a942d47c963c8fe87493a4fe18e",
+      "packSizeBytes": 34905,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2242970/library_600x900.jpg?t=1737020763",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2242970/library_hero_2x.jpg?t=1737020763",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2242970/header.jpg?t=1737020763",
+      "description": "تعريب كامل للعبة Project Tower: القوائم والحوارات والنصوص داخل اللعب (1,978 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (1,978 سطر مترجم).",
+      "linesCount": 1978
+    },
     {
       "id": "fobiastdinfnahotel",
       "title": "FobiaStDinfnaHotel",
