@@ -1,10 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T07:17:43.202Z",
+  "updatedAt": "2026-12-27T07:48:54.832Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
   "games": [
+    {
+      "id": "fort-solis",
+      "title": "Fort Solis",
+      "titleAr": "حصن سوليس",
+      "steamAppId": "1931730",
+      "folderNames": [
+        "Fort Solis"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine 5 (IoStore)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-27",
+      "isNew": true,
+      "testedVersion": "",
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/fort-solis-v1.0.0.haboot",
+      "packSha256": "7107666ca007b04b96ea97341150efcdda5b93d7776b5404c865f10696b117ed",
+      "packSizeBytes": 97550,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931730/library_600x900_2x.jpg?t=1745509581",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931730/library_hero_2x.jpg?t=1745509581",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931730/header.jpg?t=1745509581",
+      "description": "تعريب كامل للعبة Fort Solis: القوائم والحوارات والنصوص داخل اللعب (4,033 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (4,033 سطر مترجم).",
+      "linesCount": 2710
+    },
     {
       "id": "the-sinking-city",
       "title": "The Sinking City",
