@@ -1,10 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T23:12:20.184Z",
+  "updatedAt": "2026-12-27T06:48:28.139Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
   "games": [
+    {
+      "id": "the-sinking-city",
+      "title": "The Sinking City",
+      "titleAr": "المدينة الغارقة",
+      "steamAppId": "750130",
+      "folderNames": [
+        "The Sinking City"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-27",
+      "isNew": true,
+      "testedVersion": "",
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/the-sinking-city-v1.0.0.haboot",
+      "packSha256": "017bad3ef2ba2e3b96c01c727cdc37458e025e37f660babdd6c6304206f47d4c",
+      "packSizeBytes": 502562,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/750130/ff57d81232a0d1f47b6d1c5171606ccdc82a97b8/library_600x900_2x.jpg?t=1787841031",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/750130/662c8bd79e412f66c835bb9e1372722255b079fc/library_hero_2x.jpg?t=1787841031",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/750130/4fb51a8ba323000002ce2c7ffb77ed2a27aba835/header.jpg?t=1787841031",
+      "description": "تعريب كامل للعبة The Sinking City: القوائم والحوارات والنصوص داخل اللعب (11,484 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (11,484 سطر مترجم).",
+      "linesCount": 11452
+    },
     {
       "id": "project-tower",
       "title": "Project Tower",
