@@ -1,10 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T11:53:06.328Z",
+  "updatedAt": "2026-12-28T19:30:34.729Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
   "games": [
+    {
+      "id": "resident-evil-6",
+      "title": "Resident Evil 6",
+      "titleAr": "الشيطان القاطن 6",
+      "steamAppId": "221040",
+      "folderNames": [
+        "Resident Evil 6"
+      ],
+      "engine": "MTFramework",
+      "engineLabel": "Capcom MT Framework (.arc / .gmd ✓)",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-28",
+      "isNew": true,
+      "testedVersion": "",
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/resident-evil-6-v1.0.0.haboot",
+      "packSha256": "a63c1b842e70f6da9976f00d7f0ae8765ae6560b33282d46dd9c287a7e52781b",
+      "packSizeBytes": 262866,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/library_600x900_2x.jpg?t=1768960676",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/library_hero.jpg?t=1768960676",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/header.jpg?t=1768960676",
+      "description": "تعريب كامل للعبة Resident Evil 6: القوائم والحوارات والنصوص داخل اللعب (11,323 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (11,323 سطر مترجم).",
+      "linesCount": 9680
+    },
     {
       "id": "the-invincible",
       "title": "The Invincible",
