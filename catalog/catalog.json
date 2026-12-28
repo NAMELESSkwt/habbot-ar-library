@@ -1,10 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T01:33:00.197Z",
+  "updatedAt": "2026-12-28T02:01:29.118Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
   "games": [
+    {
+      "id": "the-invincible",
+      "title": "The Invincible",
+      "titleAr": "اللا يُقهر",
+      "steamAppId": "731040",
+      "folderNames": [
+        "The Invincible"
+      ],
+      "engine": "Unreal",
+      "engineLabel": "Unreal Engine",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-28",
+      "isNew": true,
+      "testedVersion": "",
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/the-invincible-v1.0.0.haboot",
+      "packSha256": "69dacb960fe0caed432a476628478ef2ee11f625927eed2739b78b7def13409c",
+      "packSizeBytes": 45188,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": false,
+        "reverseRtl": false,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/731040/library_600x900_2x.jpg?t=1796731268",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/731040/library_hero.jpg?t=1796731268",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/731040/header.jpg?t=1796731268",
+      "description": "تعريب كامل للعبة The Invincible: القوائم والحوارات والنصوص داخل اللعب (1,477 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (1,477 سطر مترجم).",
+      "linesCount": 1164
+    },
     {
       "id": "resident-evil-revelations",
       "title": "RESIDENT EVIL REVELATIONS",
