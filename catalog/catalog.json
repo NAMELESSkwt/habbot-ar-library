@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T04:18:37.990Z",
+  "updatedAt": "2026-12-29T12:29:54.980Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
@@ -1735,7 +1735,7 @@
       "isNew": true,
       "testedVersion": "",
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-review-20261226-280/control-resonant-v1.0.9.haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.10/control-resonant-v1.0.10.haboot",
       "packSha256": "77262b410db5b2db6f0edf83c6799d9f10789cf8babb6dc2039b1ff8fef81472",
       "packSizeBytes": 957395,
       "fallbackBuiltIn": true,
