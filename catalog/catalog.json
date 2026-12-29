@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T01:37:04.746Z",
+  "updatedAt": "2026-12-29T01:43:53.744Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
@@ -8,7 +8,7 @@
     {
       "id": "resident-evil-5",
       "title": "Resident Evil 5",
-      "titleAr": "العارف الشرير 5",
+      "titleAr": "ريزدنت إيفل 5",
       "steamAppId": "21690",
       "folderNames": [
         "Resident Evil 5"
@@ -43,7 +43,7 @@
     {
       "id": "resident-evil-6",
       "title": "Resident Evil 6",
-      "titleAr": "الشيطان القاطن 6",
+      "titleAr": "ريزدنت إيفل 6",
       "steamAppId": "221040",
       "folderNames": [
         "Resident Evil 6"
@@ -113,7 +113,7 @@
     {
       "id": "resident-evil-revelations",
       "title": "RESIDENT EVIL REVELATIONS",
-      "titleAr": "ريزيدنت إيفل ريفيليشنز",
+      "titleAr": "ريزدنت إيفل: ريفيليشنز",
       "steamAppId": "222480",
       "folderNames": [
         "RESIDENT EVIL REVELATIONS"
@@ -148,7 +148,7 @@
     {
       "id": "resident-evil-revelations-2",
       "title": "RESIDENT EVIL REVELATIONS 2",
-      "titleAr": "أحياء شريرة: الانكشافات 2",
+      "titleAr": "ريزدنت إيفل: ريفيليشنز 2",
       "steamAppId": "287290",
       "folderNames": [
         "RESIDENT EVIL REVELATIONS 2"
