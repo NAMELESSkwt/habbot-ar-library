@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:58:00.958Z",
+  "updatedAt": "2027-01-01T00:58:17.697Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
@@ -2012,14 +2012,14 @@
       ],
       "engine": "UnityBepInEx",
       "engineLabel": "Unity + BepInEx (AutoTranslator)",
-      "version": "1.0.12",
-      "releaseDate": "2026-12-26",
+      "version": "1.0.13",
+      "releaseDate": "2027-01-01",
       "isNew": true,
       "testedVersion": "",
       "method": "haboot",
-      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-review-20261226-280/blue-prince-v1.0.12.haboot",
-      "packSha256": "c3e485ca6851f6bf243a7ec08a574dc832b0062dde320aa83af72356270562dc",
-      "packSizeBytes": 445616,
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.13/blue-prince-v1.0.13.haboot",
+      "packSha256": "9f63e71b6220920329d408b413c4614a9495027e10b96b97c26acf166befe672",
+      "packSizeBytes": 546361,
       "fallbackBuiltIn": true,
       "stripRootDir": true,
       "targetSubdir": "",
@@ -2035,7 +2035,7 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1569580/879ac248a3b548a6bbc32771b950756378e7e922/header.jpg?t=1794319403",
       "description": "تعريب شامل مع إضافة HabootAR.ArabicRtl.dll المدمجة لتصحيح اتجاه العربية والخطوط داخل Unity IL2CPP.",
       "changelog": "مراجعة شاملة لنصوص التعريب وتحديث الحزمة.",
-      "linesCount": 18068
+      "linesCount": 19150
     },
     {
       "id": "phantom-blade-zero",
