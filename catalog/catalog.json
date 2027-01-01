@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:03:25.385Z",
+  "updatedAt": "2027-01-01T12:30:14.877Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
@@ -18,7 +18,7 @@
       "version": "1.0.0",
       "releaseDate": "2027-01-01",
       "isNew": true,
-      "testedVersion": "",
+      "testedVersion": "1.0.0",
       "method": "haboot",
       "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/metro-exodus-v1.0.0.haboot",
       "packSha256": "90d93e5a98f1df86a3a7bad56098f84ba7f5cfe693590b38bacba869f0390723",
