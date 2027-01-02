@@ -1,10 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:30:14.877Z",
+  "updatedAt": "2027-01-02T05:10:00.339Z",
   "repo": "NAMELESSkwt/habbot-ar-library",
   "discordUrl": "https://discord.gg/NYb76wFrB",
   "contactDiscordUser": "hmj52",
   "games": [
+    {
+      "id": "hitman-3",
+      "title": "HITMAN 3",
+      "titleAr": "القاتل المأجور 3",
+      "steamAppId": "1659040",
+      "folderNames": [
+        "HITMAN 3"
+      ],
+      "engine": "Glacier2",
+      "engineLabel": "Glacier 2 (HITMAN 3)",
+      "version": "1.0.0",
+      "releaseDate": "2027-01-02",
+      "isNew": true,
+      "testedVersion": "1.0.0",
+      "method": "haboot",
+      "packUrl": "https://github.com/NAMELESSkwt/habbot-ar-library/releases/download/catalog-v1.0.0/hitman-3-v1.0.0.haboot",
+      "packSha256": "891912bb10c283df16adeb9949a497de06b98a812a75c23632faf375d72422d2",
+      "packSizeBytes": 2796297,
+      "fallbackBuiltIn": true,
+      "stripRootDir": true,
+      "targetSubdir": "",
+      "installOptions": {
+        "shapeArabic": true,
+        "reverseRtl": true,
+        "keepLayout": true,
+        "targetLangSlot": "en",
+        "patchOriginalFontPaks": false
+      },
+      "posterUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659040/893b14fe999e64777ad2660cf88c52f1f403053f/library_capsule_2x.jpg?t=1798033586",
+      "heroUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659040/371975eece1ddb63b604d2e17d69d142ca157a23/library_hero_2x.jpg?t=1798033586",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659040/c62446d5c95f583a296d7f1b99045a61e2f81dea/header.jpg?t=1798033586",
+      "description": "تعريب كامل للعبة HITMAN 3: القوائم والحوارات والنصوص داخل اللعب (94,944 سطر مترجم).",
+      "changelog": "الإصدار 1.0.0 — أول إصدار (94,944 سطر مترجم).",
+      "linesCount": 83975
+    },
     {
       "id": "metro-exodus",
       "title": "Metro Exodus",
